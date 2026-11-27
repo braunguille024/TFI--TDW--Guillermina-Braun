@@ -1,0 +1,1416 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Portfolio - Guillermina Braun</title>
+
+  <!-- Bootstrap -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+
+  <!-- Bootstrap Icons -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    rel="stylesheet"
+  >
+
+  <!-- Tipografía -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Hoja de estilos -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- BARRA DE NAVEGACIÓN -->
+  <nav class="navbar navbar-expand-lg navbar-dark barra-portfolio">
+    <div class="container">
+
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+        <span class="logo-iniciales">G<span>B</span></span>
+        <span>Guillermina Braun</span>
+      </a>
+
+      <!-- Botón del menú -->
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#menuPortfolio"
+        aria-controls="menuPortfolio"
+        aria-expanded="false"
+        aria-label="Abrir menú"
+      >
+        <span>MENÚ</span>
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Enlaces del menú -->
+      <div class="collapse navbar-collapse" id="menuPortfolio">
+        <ul class="navbar-nav ms-auto">
+
+          <li class="nav-item">
+            <a class="nav-link" href="#portfolio">Portfolio</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#sobre-mi">Sobre mí</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#habilidades">Habilidades</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#contacto">Contacto</a>
+          </li>
+
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+
+
+  <main>
+
+    <!-- PRESENTACIÓN -->
+    <section class="presentacion text-center text-white py-5">
+      <div class="container">
+
+        <img
+          src="img/Perfil.jpg"
+          alt="Foto de perfil de Guillermina"
+          class="foto-perfil mb-4"
+        >
+
+        <h1 class="fw-bold">Guillermina Braun</h1>
+
+        <div class="d-flex justify-content-center align-items-center gap-3 my-3">
+          <span class="linea"></span>
+          <span class="estrella">★</span>
+          <span class="linea"></span>
+        </div>
+
+        <p>Estudiante de Informática de Gestión - Desarrolladora Web</p>
+
+      </div>
+    </section>
+
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio" class="container text-center py-5">
+
+      <h2 class="fw-bold">Portfolio</h2>
+
+      <div class="d-flex justify-content-center align-items-center gap-3 mb-5">
+        <span class="linea linea-oscura"></span>
+        <span class="estrella estrella-oscura">★</span>
+        <span class="linea linea-oscura"></span>
+      </div>
+
+      <!-- Primera fila de proyectos -->
+      <div class="row g-4">
+
+        <!-- Proyecto Lemon Pie -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div
+            class="card tarjeta-proyecto"
+            data-bs-toggle="modal"
+            data-bs-target="#modalLemonPie"
+          >
+            <img
+              src="img/lemon-pie.jpeg"
+              class="card-img-top"
+              alt="Lemon Pie"
+            >
+            <h5>Lemon Pie</h5>
+          </div>
+        </div>
+
+        <!-- Proyecto CV Batman -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div
+            class="card tarjeta-proyecto"
+            data-bs-toggle="modal"
+            data-bs-target="#modalBatman"
+          >
+            <img
+              src="img/CVBatman.png"
+              class="card-img-top"
+              alt="CV Batman"
+            >
+            <h5>CV Batman</h5>
+          </div>
+        </div>
+
+        <!-- Proyecto Súpers -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div
+            class="card tarjeta-proyecto"
+            data-bs-toggle="modal"
+            data-bs-target="#modalSupers"
+          >
+            <img
+              src="img/super.png"
+              class="card-img-top"
+              alt="Súpers"
+            >
+            <h5>Súpers</h5>
+          </div>
+        </div>
+
+        <!-- Proyecto PetShop -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div
+            class="card tarjeta-proyecto"
+            data-bs-toggle="modal"
+            data-bs-target="#modalPetShop"
+          >
+            <img
+              src="img/petshop.jpeg"
+              class="card-img-top"
+              alt="Pet Shop"
+            >
+            <h5>PetShop</h5>
+          </div>
+        </div>
+
+        <!-- Proyecto Pizzería -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div
+            class="card tarjeta-proyecto"
+            data-bs-toggle="modal"
+            data-bs-target="#modalPizzeria"
+          >
+            <img
+              src="img/piza.jpeg"
+              class="card-img-top"
+              alt="Pizzería"
+            >
+            <h5>Pizzería</h5>
+          </div>
+        </div>
+
+        <!-- Proyecto GameShop -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div
+            class="card tarjeta-proyecto"
+            data-bs-toggle="modal"
+            data-bs-target="#modalGameShop"
+          >
+            <img
+              src="img/gameshop.jpeg"
+              class="card-img-top"
+              alt="GameShop"
+            >
+            <h5>GameShop</h5>
+          </div>
+        </div>
+
+      </div>
+
+
+      <!-- Segunda fila de proyectos -->
+      <div class="row g-4 mt-1">
+
+        <!-- Proyecto Bienvenidxs al club -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div
+            class="card tarjeta-proyecto"
+            data-bs-toggle="modal"
+            data-bs-target="#modalBienvenidxsalclub"
+          >
+            <img
+              src="img/Bienvenidxs al club.png"
+              class="card-img-top"
+              alt="Bienvenidxs al club"
+            >
+            <h5>Bienvenidxs al club</h5>
+          </div>
+        </div>
+
+        <!-- Proyecto Tarjetas de héroes -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div
+            class="card tarjeta-proyecto"
+            data-bs-toggle="modal"
+            data-bs-target="#modalTarjetasdehroes"
+          >
+            <img
+              src="img/Tarjetas de heroes.png"
+              class="card-img-top"
+              alt="Tarjetas de héroes"
+            >
+            <h5>Tarjetas de héroes</h5>
+          </div>
+        </div>
+
+        <!-- Proyecto Animaciones -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div
+            class="card tarjeta-proyecto"
+            data-bs-toggle="modal"
+            data-bs-target="#modalAnimaciones"
+          >
+            <img
+              src="img/Animaciones.png"
+              class="card-img-top"
+              alt="Animaciones"
+            >
+            <h5>Animaciones</h5>
+          </div>
+        </div>
+
+        <!-- Proyecto Tarjetas de héroes SCSS -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div
+            class="card tarjeta-proyecto"
+            data-bs-toggle="modal"
+            data-bs-target="#modalTarjetasdehroesSCSS"
+          >
+            <img
+              src="img/Tarjetas de heroes - SCSS.png"
+              class="card-img-top"
+              alt="Tarjetas de héroes SCSS"
+            >
+            <h5>Tarjetas de héroes SCSS</h5>
+          </div>
+        </div>
+
+        <!-- Proyecto MasterDev -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div
+            class="card tarjeta-proyecto"
+            data-bs-toggle="modal"
+            data-bs-target="#modalMasterDev"
+          >
+            <img
+              src="img/MasterDev.png"
+              class="card-img-top"
+              alt="MasterDev"
+            >
+            <h5>MasterDev</h5>
+          </div>
+        </div>
+
+        <!-- Proyecto Rompecabezas -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div
+            class="card tarjeta-proyecto"
+            data-bs-toggle="modal"
+            data-bs-target="#modalRompecabezas"
+          >
+            <img
+              src="img/Rompecabezas.png"
+              class="card-img-top"
+              alt="Rompecabezas"
+            >
+            <h5>Rompecabezas</h5>
+          </div>
+        </div>
+
+        <!-- Proyecto InstFront -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div
+            class="card tarjeta-proyecto"
+            data-bs-toggle="modal"
+            data-bs-target="#modalInstFront"
+          >
+            <img
+              src="img/InstaFront.png"
+              class="card-img-top"
+              alt="InstFront"
+            >
+            <h5>InstFront</h5>
+          </div>
+        </div>
+
+        <!-- Proyecto Bootstrap -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div
+            class="card tarjeta-proyecto"
+            data-bs-toggle="modal"
+            data-bs-target="#modalBootstrap"
+          >
+            <img
+              src="img/Bootstrap.png"
+              class="card-img-top"
+              alt="Bootstrap"
+            >
+            <h5>Bootstrap</h5>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- SOBRE MÍ -->
+    <section id="sobre-mi" class="sobre-mi text-white py-5">
+      <div class="container text-center">
+
+        <h2 class="fw-bold">Sobre mí</h2>
+
+        <div class="d-flex justify-content-center align-items-center gap-3 my-3">
+          <span class="linea"></span>
+          <span class="estrella">★</span>
+          <span class="linea"></span>
+        </div>
+
+        <div class="row justify-content-center text-start mt-4">
+
+          <div class="col-12 col-md-4">
+            <p>
+              Soy estudiante y me interesa el diseño y desarrollo web.
+              Me gusta aprender nuevas herramientas y crear páginas que
+              sean atractivas, organizadas y fáciles de utilizar.
+            </p>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <p>
+              Durante mi formación trabajé con HTML, CSS, JavaScript,
+              Sass y Bootstrap. En este portfolio comparto algunos de
+              los proyectos que fui realizando durante la cursada.
+            </p>
+          </div>
+
+        </div>
+
+        <!-- Enlace al currículum -->
+        <a
+          href="https://braunguille024.github.io/Mi-CV/"
+          class="btn btn-outline-light mt-3"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <i class="bi bi-file-earmark-person"></i> Ver mi CV
+        </a>
+
+      </div>
+    </section>
+
+
+    <!-- HABILIDADES -->
+    <section id="habilidades" class="habilidades text-center py-5">
+      <div class="container">
+
+        <h2 class="fw-bold">Habilidades</h2>
+
+        <div class="d-flex justify-content-center align-items-center gap-3 my-3">
+          <span class="linea linea-oscura"></span>
+          <span class="estrella estrella-oscura">★</span>
+          <span class="linea linea-oscura"></span>
+        </div>
+
+        <div class="row justify-content-center g-3 mt-3">
+
+          <!-- Desarrollo web -->
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="habilidad h-100">
+              <i class="bi bi-code-slash"></i>
+              <h5>Desarrollo web</h5>
+              <p>HTML, CSS, JavaScript, Bootstrap y Sass.</p>
+            </div>
+          </div>
+
+          <!-- Ofimática -->
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="habilidad h-100">
+              <i class="bi bi-file-earmark-text"></i>
+              <h5>Ofimática</h5>
+              <p>Microsoft Word, Excel, PowerPoint y LibreOffice.</p>
+            </div>
+          </div>
+
+          <!-- Diseño y edición -->
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="habilidad h-100">
+              <i class="bi bi-images"></i>
+              <h5>Diseño y edición</h5>
+              <p>Edición de imágenes y videos. Canva, GIMP e Inkscape.</p>
+            </div>
+          </div>
+
+          <!-- Herramientas digitales -->
+          <div class="col-12 col-sm-6 col-lg-3">
+            <div class="habilidad h-100">
+              <i class="bi bi-laptop"></i>
+              <h5>Herramientas digitales</h5>
+              <p>
+                Uso de internet, correo electrónico, redes sociales
+                y gestión de archivos.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="container py-5">
+
+      <h2 class="fw-bold text-center">Contáctame</h2>
+
+      <div class="d-flex justify-content-center align-items-center gap-3 my-3">
+        <span class="linea linea-oscura"></span>
+        <span class="estrella estrella-oscura">★</span>
+        <span class="linea linea-oscura"></span>
+      </div>
+
+      <!-- Formulario de contacto -->
+      <form class="formulario-contacto mx-auto mt-4">
+
+        <div class="mb-3">
+          <label for="nombre" class="form-label">Nombre Completo</label>
+          <input
+            type="text"
+            class="form-control"
+            id="nombre"
+            required
+          >
+        </div>
+
+        <div class="mb-3">
+          <label for="email" class="form-label">Email</label>
+          <input
+            type="email"
+            class="form-control"
+            id="email"
+            required
+          >
+        </div>
+
+        <div class="mb-3">
+          <label for="telefono" class="form-label">Número de Teléfono</label>
+          <input
+            type="tel"
+            class="form-control"
+            id="telefono"
+          >
+        </div>
+
+        <div class="mb-3">
+          <label for="mensaje" class="form-label">Mensaje</label>
+          <textarea
+            class="form-control"
+            id="mensaje"
+            rows="4"
+            required
+          ></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-secondary">
+          Enviar
+        </button>
+
+        <!-- Mensaje que aparece al completar el formulario -->
+        <div
+          id="mensaje-confirmacion"
+          class="alert alert-success mt-3 d-none"
+          role="status"
+        >
+          ¡Gracias! Los campos se completaron correctamente.
+        </div>
+
+      </form>
+    </section>
+
+  </main>
+
+
+  <!-- PIE DE PÁGINA -->
+  <footer>
+
+    <div class="pie-principal text-white py-5">
+      <div class="container">
+
+        <div class="row text-center g-4">
+
+          <!-- Ubicación -->
+          <div class="col-12 col-md-4">
+            <h5>MI LUGAR</h5>
+            <p>
+              General Acha, La Pampa<br>
+              Argentina
+            </p>
+          </div>
+
+          <!-- Redes sociales -->
+          <div class="col-12 col-md-4">
+            <h5>SIGAMOS CONECTADOS</h5>
+
+            <div class="d-flex justify-content-center gap-2">
+
+              <a
+                href="https://www.facebook.com/?locale=es_LA"
+                class="red-social"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook"
+              >
+                <i class="bi bi-facebook"></i>
+              </a>
+
+              <a
+                href="https://www.instagram.com/"
+                class="red-social"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+              >
+                <i class="bi bi-instagram"></i>
+              </a>
+
+              <a
+                href="https://github.com/braunguille024"
+                class="red-social"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub"
+              >
+                <i class="bi bi-github"></i>
+              </a>
+
+            </div>
+          </div>
+
+          <!-- Información personal -->
+          <div class="col-12 col-md-4">
+            <h5>SOBRE MÍ</h5>
+            <p>
+              Soy estudiante de Informática de Gestión, creativa y con
+              muchas ganas de seguir aprendiendo sobre diseño y
+              desarrollo web.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Copyright -->
+    <div class="pie-inferior text-white text-center py-3">
+      <small>Copyright © Guillermina Braun 2026</small>
+    </div>
+
+  </footer>
+
+
+  <!-- VENTANAS DE LOS PROYECTOS -->
+
+
+  <!-- Modal Lemon Pie -->
+  <div
+    class="modal fade"
+    id="modalLemonPie"
+    tabindex="-1"
+    aria-labelledby="tituloLemonPie"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+
+        <div class="modal-header">
+          <h2 class="modal-title" id="tituloLemonPie">Lemon Pie</h2>
+
+          <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="modal"
+            aria-label="Cerrar"
+          ></button>
+        </div>
+
+        <div class="modal-body text-center">
+          <img
+            src="img/lemon-pie.jpeg"
+            class="imagen-modal mb-4"
+            alt="Lemon Pie"
+          >
+          <p>Proyecto Lemon Pie realizado en el Taller de Diseño Web.</p>
+        </div>
+
+        <div class="modal-footer">
+          <a
+            href="https://github.com/braunguille024/Mesa-de-trabajo-C5S---Etiquetas"
+            class="btn btn-secondary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Ver código
+          </a>
+
+          <button
+            type="button"
+            class="btn btn-secondary"
+            data-bs-dismiss="modal"
+          >
+            Cerrar
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Modal CV Batman -->
+  <div
+    class="modal fade"
+    id="modalBatman"
+    tabindex="-1"
+    aria-labelledby="tituloBatman"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+
+        <div class="modal-header">
+          <h2 class="modal-title" id="tituloBatman">CV Batman</h2>
+
+          <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="modal"
+            aria-label="Cerrar"
+          ></button>
+        </div>
+
+        <div class="modal-body text-center">
+          <img
+            src="img/CVBatman.png"
+            class="imagen-modal mb-4"
+            alt="CV Batman"
+          >
+          <p>Proyecto de currículum de Batman realizado con HTML y CSS.</p>
+        </div>
+
+        <div class="modal-footer">
+          <a
+            href="https://github.com/braunguille024/Mesa-de-trabajo-C7S---Hoja-de-estilos"
+            class="btn btn-secondary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Ver código
+          </a>
+
+          <button
+            type="button"
+            class="btn btn-secondary"
+            data-bs-dismiss="modal"
+          >
+            Cerrar
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Modal Súpers -->
+  <div
+    class="modal fade"
+    id="modalSupers"
+    tabindex="-1"
+    aria-labelledby="tituloSupers"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+
+        <div class="modal-header">
+          <h2 class="modal-title" id="tituloSupers">Súpers</h2>
+
+          <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="modal"
+            aria-label="Cerrar"
+          ></button>
+        </div>
+
+        <div class="modal-body text-center">
+          <img
+            src="img/super.png"
+            class="imagen-modal mb-4"
+            alt="Súpers"
+          >
+          <p>
+            Proyecto de tarjetas de superhéroes desarrollado en el
+            Taller de Diseño Web.
+          </p>
+        </div>
+
+        <div class="modal-footer">
+          <a
+            href="https://github.com/braunguille024/Mesa-de-trabajo-C14S---Dise-o-adaptativo"
+            class="btn btn-secondary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Ver código
+          </a>
+
+          <button
+            type="button"
+            class="btn btn-secondary"
+            data-bs-dismiss="modal"
+          >
+            Cerrar
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Modal Pet Shop -->
+  <div
+    class="modal fade"
+    id="modalPetShop"
+    tabindex="-1"
+    aria-labelledby="tituloPetShop"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+
+        <div class="modal-header">
+          <h2 class="modal-title" id="tituloPetShop">Pet Shop</h2>
+
+          <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="modal"
+            aria-label="Cerrar"
+          ></button>
+        </div>
+
+        <div class="modal-body text-center">
+          <img
+            src="img/petshop.jpeg"
+            class="imagen-modal mb-4"
+            alt="Pet Shop"
+          >
+          <p>Proyecto de página web para una tienda de mascotas.</p>
+        </div>
+
+        <div class="modal-footer">
+          <a
+            href="https://github.com/braunguille024/PetShop"
+            class="btn btn-secondary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Ver código
+          </a>
+
+          <button
+            type="button"
+            class="btn btn-secondary"
+            data-bs-dismiss="modal"
+          >
+            Cerrar
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Modal Pizzería -->
+  <div
+    class="modal fade"
+    id="modalPizzeria"
+    tabindex="-1"
+    aria-labelledby="tituloPizzeria"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+
+        <div class="modal-header">
+          <h2 class="modal-title" id="tituloPizzeria">Pizzería</h2>
+
+          <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="modal"
+            aria-label="Cerrar"
+          ></button>
+        </div>
+
+        <div class="modal-body text-center">
+          <img
+            src="img/piza.jpeg"
+            class="imagen-modal mb-4"
+            alt="Pizzería"
+          >
+          <p>Proyecto de maquetación de una página web para una pizzería.</p>
+        </div>
+
+        <div class="modal-footer">
+          <a
+            href="https://github.com/braunguille024/Mesa-de-trabajo-C11S---Flexbox"
+            class="btn btn-secondary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Ver código
+          </a>
+
+          <button
+            type="button"
+            class="btn btn-secondary"
+            data-bs-dismiss="modal"
+          >
+            Cerrar
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Modal Game Shop -->
+  <div
+    class="modal fade"
+    id="modalGameShop"
+    tabindex="-1"
+    aria-labelledby="tituloGameShop"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+
+        <div class="modal-header">
+          <h2 class="modal-title" id="tituloGameShop">Game Shop</h2>
+
+          <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="modal"
+            aria-label="Cerrar"
+          ></button>
+        </div>
+
+        <div class="modal-body text-center">
+          <img
+            src="img/gameshop.jpeg"
+            class="imagen-modal mb-4"
+            alt="Game Shop"
+          >
+          <p>Proyecto Game Shop realizado durante la cursada.</p>
+        </div>
+
+        <div class="modal-footer">
+          <a
+            href="https://github.com/braunguille024/Game-Shop---Simulacro-2do-Parcial"
+            class="btn btn-secondary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Ver código
+          </a>
+
+          <button
+            type="button"
+            class="btn btn-secondary"
+            data-bs-dismiss="modal"
+          >
+            Cerrar
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Modal Bienvenidxs al club -->
+  <div
+    class="modal fade"
+    id="modalBienvenidxsalclub"
+    tabindex="-1"
+    aria-labelledby="tituloBienvenidxsalclub"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+
+        <div class="modal-header">
+          <h2 class="modal-title" id="tituloBienvenidxsalclub">
+            Bienvenidxs al club
+          </h2>
+
+          <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="modal"
+            aria-label="Cerrar"
+          ></button>
+        </div>
+
+        <div class="modal-body text-center">
+          <img
+            src="img/Bienvenidxs al club.png"
+            class="imagen-modal mb-4"
+            alt="Bienvenidxs al club"
+          >
+          <p>
+            Práctica de uso de herramientas y recursos para trabajar
+            en el desarrollo web.
+          </p>
+        </div>
+
+        <div class="modal-footer">
+          <a
+            href="https://github.com/braunguille024/Mesa-de-trabajo-C2S---Uso-de-herramientas"
+            class="btn btn-secondary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Ver código
+          </a>
+
+          <button
+            type="button"
+            class="btn btn-secondary"
+            data-bs-dismiss="modal"
+          >
+            Cerrar
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Modal Tarjetas de héroes -->
+  <div
+    class="modal fade"
+    id="modalTarjetasdehroes"
+    tabindex="-1"
+    aria-labelledby="tituloTarjetasdehroes"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+
+        <div class="modal-header">
+          <h2 class="modal-title" id="tituloTarjetasdehroes">
+            Tarjetas de héroes
+          </h2>
+
+          <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="modal"
+            aria-label="Cerrar"
+          ></button>
+        </div>
+
+        <div class="modal-body text-center">
+          <img
+            src="img/Tarjetas de heroes.png"
+            class="imagen-modal mb-4"
+            alt="Tarjetas de héroes"
+          >
+          <p>
+            Diseño de tarjetas de superhéroes utilizando pseudo-selectores
+            en CSS.
+          </p>
+        </div>
+
+        <div class="modal-footer">
+          <a
+            href="https://github.com/braunguille024/Mesa-de-trabajo-C17S---Pseudo-selectores"
+            class="btn btn-secondary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Ver código
+          </a>
+
+          <button
+            type="button"
+            class="btn btn-secondary"
+            data-bs-dismiss="modal"
+          >
+            Cerrar
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Modal Animaciones -->
+  <div
+    class="modal fade"
+    id="modalAnimaciones"
+    tabindex="-1"
+    aria-labelledby="tituloAnimaciones"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+
+        <div class="modal-header">
+          <h2 class="modal-title" id="tituloAnimaciones">Animaciones</h2>
+
+          <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="modal"
+            aria-label="Cerrar"
+          ></button>
+        </div>
+
+        <div class="modal-body text-center">
+          <img
+            src="img/Animaciones.png"
+            class="imagen-modal mb-4"
+            alt="Animaciones"
+          >
+          <p>Ejercicio de animaciones y efectos visuales realizados con CSS.</p>
+        </div>
+
+        <div class="modal-footer">
+          <a
+            href="https://github.com/braunguille024/Mesa-de-trabajo-C19S---Animaciones-en-CSS"
+            class="btn btn-secondary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Ver código
+          </a>
+
+          <button
+            type="button"
+            class="btn btn-secondary"
+            data-bs-dismiss="modal"
+          >
+            Cerrar
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Modal Tarjetas de héroes SCSS -->
+  <div
+    class="modal fade"
+    id="modalTarjetasdehroesSCSS"
+    tabindex="-1"
+    aria-labelledby="tituloTarjetasdehroesSCSS"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+
+        <div class="modal-header">
+          <h2 class="modal-title" id="tituloTarjetasdehroesSCSS">
+            Tarjetas de héroes SCSS
+          </h2>
+
+          <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="modal"
+            aria-label="Cerrar"
+          ></button>
+        </div>
+
+        <div class="modal-body text-center">
+          <img
+            src="img/Tarjetas de heroes - SCSS.png"
+            class="imagen-modal mb-4"
+            alt="Tarjetas de héroes SCSS"
+          >
+          <p>Versión de las tarjetas de héroes trabajada con Sass y SCSS.</p>
+        </div>
+
+        <div class="modal-footer">
+          <a
+            href="https://github.com/braunguille024/Mesa-de-trabajo-C22S---Preprocesador-CSS-Sass"
+            class="btn btn-secondary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Ver código
+          </a>
+
+          <button
+            type="button"
+            class="btn btn-secondary"
+            data-bs-dismiss="modal"
+          >
+            Cerrar
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Modal MasterDev -->
+  <div
+    class="modal fade"
+    id="modalMasterDev"
+    tabindex="-1"
+    aria-labelledby="tituloMasterDev"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+
+        <div class="modal-header">
+          <h2 class="modal-title" id="tituloMasterDev">MasterDev</h2>
+
+          <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="modal"
+            aria-label="Cerrar"
+          ></button>
+        </div>
+
+        <div class="modal-body text-center">
+          <img
+            src="img/MasterDev.png"
+            class="imagen-modal mb-4"
+            alt="MasterDev"
+          >
+          <p>
+            Maquetación de una página web aplicando herramientas
+            y recursos de Sass.
+          </p>
+        </div>
+
+        <div class="modal-footer">
+          <a
+            href="https://github.com/braunguille024/Mesa-de-trabajo-C23S---Preprocesador-Sass-II"
+            class="btn btn-secondary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Ver código
+          </a>
+
+          <button
+            type="button"
+            class="btn btn-secondary"
+            data-bs-dismiss="modal"
+          >
+            Cerrar
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Modal Rompecabezas -->
+  <div
+    class="modal fade"
+    id="modalRompecabezas"
+    tabindex="-1"
+    aria-labelledby="tituloRompecabezas"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+
+        <div class="modal-header">
+          <h2 class="modal-title" id="tituloRompecabezas">
+            Rompecabezas
+          </h2>
+
+          <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="modal"
+            aria-label="Cerrar"
+          ></button>
+        </div>
+
+        <div class="modal-body text-center">
+          <img
+            src="img/Rompecabezas.png"
+            class="imagen-modal mb-4"
+            alt="Rompecabezas"
+          >
+          <p>Diseño de un rompecabezas utilizando CSS Grid Layout.</p>
+        </div>
+
+        <div class="modal-footer">
+          <a
+            href="https://github.com/braunguille024/Mesa-de-trabajo-C25S---Grid-Layout"
+            class="btn btn-secondary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Ver código
+          </a>
+
+          <button
+            type="button"
+            class="btn btn-secondary"
+            data-bs-dismiss="modal"
+          >
+            Cerrar
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Modal InstFront -->
+  <div
+    class="modal fade"
+    id="modalInstFront"
+    tabindex="-1"
+    aria-labelledby="tituloInstFront"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+
+        <div class="modal-header">
+          <h2 class="modal-title" id="tituloInstFront">InstFront</h2>
+
+          <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="modal"
+            aria-label="Cerrar"
+          ></button>
+        </div>
+
+        <div class="modal-body text-center">
+          <img
+            src="img/InstaFront.png"
+            class="imagen-modal mb-4"
+            alt="InstFront"
+          >
+          <p>Maquetación de una interfaz inspirada en una red social.</p>
+        </div>
+
+        <div class="modal-footer">
+          <a
+            href="https://github.com/braunguille024/Mesa-de-trabajo-C25S--InstFrond"
+            class="btn btn-secondary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Ver código
+          </a>
+
+          <button
+            type="button"
+            class="btn btn-secondary"
+            data-bs-dismiss="modal"
+          >
+            Cerrar
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Modal Bootstrap -->
+  <div
+    class="modal fade"
+    id="modalBootstrap"
+    tabindex="-1"
+    aria-labelledby="tituloBootstrap"
+    aria-hidden="true"
+  >
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+
+        <div class="modal-header">
+          <h2 class="modal-title" id="tituloBootstrap">Bootstrap</h2>
+
+          <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="modal"
+            aria-label="Cerrar"
+          ></button>
+        </div>
+
+        <div class="modal-body text-center">
+          <img
+            src="img/Bootstrap.png"
+            class="imagen-modal mb-4"
+            alt="Bootstrap"
+          >
+          <p>Práctica de maquetación y diseño web utilizando Bootstrap.</p>
+        </div>
+
+        <div class="modal-footer">
+          <a
+            href="https://github.com/braunguille024/Mesa-de-trabajo-C26S---Bootstrap"
+            class="btn btn-secondary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Ver código
+          </a>
+
+          <button
+            type="button"
+            class="btn btn-secondary"
+            data-bs-dismiss="modal"
+          >
+            Cerrar
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+
+  <!-- JavaScript de Bootstrap -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- JavaScript propio -->
+  <script src="js/script.js"></script>
+
+</body>
+</html>
